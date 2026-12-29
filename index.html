@@ -22,9 +22,21 @@
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 </head>
 <body>
+  <canvas id="starfield-canvas" class="starfield-canvas no-print" aria-hidden="true"></canvas>
+  <div id="scroll-progress" class="scroll-progress no-print" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <nav class="orbital-rail no-print" aria-label="Quick section navigation">
+    <a href="#home" class="orbital-dot is-active" title="Home" aria-label="Jump to Home"></a>
+    <a href="#projects" class="orbital-dot" title="Projects" aria-label="Jump to Projects"></a>
+    <a href="#about" class="orbital-dot" title="About &amp; Skills" aria-label="Jump to About and Skills"></a>
+    <a href="#experience" class="orbital-dot" title="Experience" aria-label="Jump to Experience"></a>
+    <a href="#resume" class="orbital-dot" title="Resume" aria-label="Jump to Resume"></a>
+    <a href="#contact" class="orbital-dot" title="Contact" aria-label="Jump to Contact"></a>
+  </nav>
 
   <!-- Sticky Navigation Header -->
   <header class="site-header" role="banner">
@@ -72,6 +84,7 @@
   <main id="main-content">
     <!-- 1. HOME / HERO SECTION -->
     <section id="home" class="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg-layer" aria-hidden="true"></div>
       <div class="container">
         <div class="hero-center">
           <div class="hero-portrait-wrap">
@@ -106,6 +119,9 @@
           <div class="hero-cta">
             <a href="#projects" class="btn btn-primary">View Projects</a>
             <a href="#resume" class="btn btn-secondary">View &amp; Download Resume</a>
+            <button type="button" id="hero-flyover-btn" class="btn btn-secondary">
+              &#9992; Start Flyover Tour
+            </button>
           </div>
 
           <div class="hero-socials" aria-label="Professional links">
@@ -162,7 +178,7 @@
 
         <div class="projects-grid">
           <!-- Project 1: Agamya -->
-          <article class="card project-card" data-category="fullstack backend">
+          <article class="card project-card reveal" data-category="fullstack backend">
             <div class="project-visual">
               <img
                 src="assets/agamya-architecture.svg"
@@ -220,7 +236,7 @@
           </article>
 
           <!-- Project 2: Tourism Booking System -->
-          <article class="card project-card" data-category="fullstack backend">
+          <article class="card project-card reveal reveal-delay-1" data-category="fullstack backend">
             <div class="project-visual">
               <img
                 src="assets/tourism-architecture.svg"
@@ -310,7 +326,7 @@
         </div>
 
         <div class="about-grid">
-          <div class="card">
+          <div class="card reveal">
             <h3>My Engineering Journey</h3>
             <p style="margin-top: 12px;">
               I am a third-year Computer Engineering student at <strong>Ahmedabad Institute of Technology (GTU)</strong>
@@ -337,7 +353,7 @@
             <p style="margin-top: 6px; margin-bottom: 0;">English &middot; Hindi &middot; Gujarati</p>
           </div>
 
-          <div class="card">
+          <div class="card reveal reveal-delay-1">
             <div class="tabs-header" role="tablist" aria-label="Skills and Education tabs">
               <button
                 type="button"
@@ -451,7 +467,7 @@
           <div>
             <h3 class="exp-column-title">Internship Experience</h3>
             <div class="timeline-list">
-              <article class="card timeline-card">
+              <article class="card timeline-card reveal">
                 <h4 class="role-title">Backend Development Intern</h4>
                 <div class="company-name">CodeAlpha</div>
                 <p style="margin: 0;">
@@ -460,7 +476,7 @@
                 </p>
               </article>
 
-              <article class="card timeline-card">
+              <article class="card timeline-card reveal reveal-delay-1">
                 <h4 class="role-title">Software Testing Intern</h4>
                 <div class="company-name">iStudio</div>
                 <p style="margin: 0;">
@@ -474,7 +490,7 @@
           <div>
             <h3 class="exp-column-title">Achievements &amp; Hackathons</h3>
             <div class="timeline-list">
-              <article class="card timeline-card">
+              <article class="card timeline-card reveal">
                 <span class="tag tag--accent" style="margin-bottom: 10px;">1st Place / Winner</span>
                 <h4 class="role-title">Hackathon Winner — INDUS</h4>
                 <p style="margin: 0;">
@@ -483,7 +499,7 @@
                 </p>
               </article>
 
-              <article class="card timeline-card">
+              <article class="card timeline-card reveal reveal-delay-1">
                 <h4 class="role-title">Multi-Hackathon Participant</h4>
                 <p style="margin: 0;">
                   Participated in multiple hackathons involving collaborative team problem solving,
@@ -513,7 +529,7 @@
           </div>
         </div>
 
-        <div class="resume-sheet">
+        <div class="resume-sheet reveal">
           <div class="resume-sheet-header">
             <div>
               <h3 style="font-size: 1.5rem; margin-bottom: 4px;">Pallavi Gajendrabhai Sevak</h3>
@@ -611,10 +627,14 @@
               <strong style="min-width: 72px; color: var(--text-primary);">GitHub</strong>
               <span>github.com/pallavisevak15 &nearr;</span>
             </a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Ahmedabad,+Gujarat,+India" target="_blank" rel="noopener noreferrer" class="contact-info-item">
+              <strong style="min-width: 72px; color: var(--text-primary);">Location</strong>
+              <span>Ahmedabad, Gujarat, India (Map) &nearr;</span>
+            </a>
           </div>
         </div>
 
-        <div class="card">
+        <div class="card reveal reveal-delay-1">
           <form id="contact-form" class="contact-form" novalidate>
             <div class="form-row">
               <div class="form-field">
@@ -675,6 +695,81 @@
     </section>
   </main>
 
+  <!-- Interactive Flyover Route Mini-Map (Google Maps-style) -->
+  <section id="flyover-map-card" class="flyover-map-card no-print" aria-label="Portfolio flyover route map" hidden>
+    <div class="flyover-map-header">
+      <span>EARTH SATELLITE FLYOVER &middot; AHMEDABAD, INDIA</span>
+      <span id="flyover-coords">23.0225&deg; N, 72.5714&deg; E</span>
+    </div>
+    <div id="earth-map" class="earth-map" aria-label="Satellite Earth surface flyover map"></div>
+    <svg id="flyover-svg-fallback" class="flyover-map-svg" viewBox="0 0 340 96" role="img" aria-label="6-stop portfolio flyover route map" hidden>
+      <defs>
+        <linearGradient id="routeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#7138C8"/>
+          <stop offset="100%" stop-color="#C9A7FF"/>
+        </linearGradient>
+      </defs>
+      <!-- Subtle map grid -->
+      <path d="M0 24 H340 M0 48 H340 M0 72 H340 M68 0 V96 M136 0 V96 M204 0 V96 M272 0 V96" stroke="rgba(201,167,255,0.08)" stroke-width="1"/>
+      <!-- Base dashed flight path -->
+      <polyline points="26,64 84,30 144,62 204,28 262,62 314,32" fill="none" stroke="rgba(201,167,255,0.22)" stroke-width="2" stroke-dasharray="4 4"/>
+      <!-- Active forward-progress route -->
+      <polyline id="flyover-route-active" points="26,64" fill="none" stroke="url(#routeGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- 6 Interactive Waypoint Pins -->
+      <g class="map-node is-active" data-flyover-index="0" transform="translate(26, 64)" tabindex="0" role="button" aria-label="Fly to Home">
+        <circle class="map-pulse" r="6"/>
+        <circle class="node-core" r="6"/>
+        <text x="0" y="18" text-anchor="middle">Home</text>
+      </g>
+      <g class="map-node" data-flyover-index="1" transform="translate(84, 30)" tabindex="0" role="button" aria-label="Fly to Projects">
+        <circle class="map-pulse" r="6"/>
+        <circle class="node-core" r="6"/>
+        <text x="0" y="-12" text-anchor="middle">Projects</text>
+      </g>
+      <g class="map-node" data-flyover-index="2" transform="translate(144, 62)" tabindex="0" role="button" aria-label="Fly to About and Skills">
+        <circle class="map-pulse" r="6"/>
+        <circle class="node-core" r="6"/>
+        <text x="0" y="18" text-anchor="middle">Skills</text>
+      </g>
+      <g class="map-node" data-flyover-index="3" transform="translate(204, 28)" tabindex="0" role="button" aria-label="Fly to Experience">
+        <circle class="map-pulse" r="6"/>
+        <circle class="node-core" r="6"/>
+        <text x="0" y="-12" text-anchor="middle">Exp</text>
+      </g>
+      <g class="map-node" data-flyover-index="4" transform="translate(262, 62)" tabindex="0" role="button" aria-label="Fly to Resume">
+        <circle class="map-pulse" r="6"/>
+        <circle class="node-core" r="6"/>
+        <text x="0" y="18" text-anchor="middle">Resume</text>
+      </g>
+      <g class="map-node" data-flyover-index="5" transform="translate(314, 32)" tabindex="0" role="button" aria-label="Fly to Contact">
+        <circle class="map-pulse" r="6"/>
+        <circle class="node-core" r="6"/>
+        <text x="0" y="-12" text-anchor="middle">Contact</text>
+      </g>
+
+      <!-- Moving Flight Marker -->
+      <circle id="flyover-marker" cx="26" cy="64" r="3.5" fill="#ffffff" stroke="#7138C8" stroke-width="2" style="transition: cx 480ms cubic-bezier(0.22,1,0.36,1), cy 480ms cubic-bezier(0.22,1,0.36,1);"/>
+    </svg>
+  </section>
+
+  <!-- Google Maps-Style Guided Flyover HUD -->
+  <aside id="flyover-hud" class="flyover-hud no-print" aria-label="Guided portfolio flyover tour">
+    <button type="button" id="flyover-prev" class="flyover-btn flyover-btn--icon" aria-label="Previous waypoint" title="Previous stop">
+      &lsaquo;
+    </button>
+    <button type="button" id="flyover-toggle" class="flyover-btn" aria-pressed="false">
+      &#9654; Flyover
+    </button>
+    <span id="flyover-status" class="flyover-status" aria-live="polite">1/6 &middot; Home (Ahmedabad)</span>
+    <button type="button" id="flyover-map-toggle" class="flyover-btn" aria-expanded="false" aria-controls="flyover-map-card">
+      Map
+    </button>
+    <button type="button" id="flyover-next" class="flyover-btn flyover-btn--icon" aria-label="Next waypoint" title="Next stop">
+      &rsaquo;
+    </button>
+  </aside>
+
   <footer class="site-footer" role="contentinfo">
     <div class="container footer-inner">
       <p style="margin: 0;">&copy; <span id="current-year"></span> Pallavi Gajendrabhai Sevak. Built with semantic HTML, CSS &amp; JS.</p>
@@ -696,6 +791,7 @@
     </div>
   </div>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script type="module" src="js/main.js"></script>
 </body>
 </html>
