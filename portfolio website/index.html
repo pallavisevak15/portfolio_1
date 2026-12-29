@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pallavi Gajendrabhai Sevak — Computer Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Pallavi Gajendrabhai Sevak, third-year Computer Engineering student at Ahmedabad Institute of Technology (GTU). Full-Stack Development, Backend (FastAPI), Databases, AI/ML, and Data Analytics.">
+  <meta name="author" content="Pallavi Gajendrabhai Sevak">
+
+  <!-- Open Graph / Social Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pallavi Gajendrabhai Sevak — Computer Engineering Portfolio">
+  <meta property="og:description" content="Third-year Computer Engineering student (8.95/10 CGPA) at AIT (GTU). INDUS Hackathon Winner building full-stack, backend, and AI/ML solutions.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Modern Engineering Font Pairing: Space Grotesk + Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" role="banner">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-logo" aria-label="Pallavi Sevak Home">
+        <span class="brand-mark" aria-hidden="true">PS</span>
+        <span>Pallavi Sevak</span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#about" class="nav-link">About &amp; Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+          title="Toggle color theme"
+        >
+          <span id="theme-icon" aria-hidden="true">&#9790;</span>
+        </button>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="icon-btn mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span aria-hidden="true">&#9776;</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-center">
+          <div class="hero-portrait-wrap">
+            <img
+              src="assets/pallavi-photo.jpg"
+              alt="Portrait of Pallavi Gajendrabhai Sevak, Computer Engineering student"
+              class="hero-portrait"
+              width="136"
+              height="136"
+            >
+          </div>
+
+          <span class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Seeking Internships &amp; Placements
+          </span>
+
+          <h1 id="hero-heading" class="hero-title">
+            Pallavi Gajendrabhai Sevak
+          </h1>
+
+          <p class="hero-role">
+            Computer Engineering Student &middot; Full-Stack Development &middot; AI/ML &middot; Data Analytics
+          </p>
+
+          <p class="hero-bio">
+            Third-year Computer Engineering student at <strong>Ahmedabad Institute of Technology (GTU)</strong>
+            with an <strong>8.95/10 CGPA</strong> and hands-on experience in web development, backend engineering,
+            databases, Machine Learning, and Deep Learning. Hackathon winner building practical, technology-driven solutions.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#resume" class="btn btn-secondary">View &amp; Download Resume</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Professional links">
+            <a href="https://github.com/pallavisevak15" target="_blank" rel="noopener noreferrer" class="social-link">
+              GitHub &nearr;
+            </a>
+            <a href="https://www.linkedin.com/in/pallavi-sevak-74a9a534a" target="_blank" rel="noopener noreferrer" class="social-link">
+              LinkedIn &nearr;
+            </a>
+            <a href="mailto:sevakpallavi886@gmail.com" class="social-link">
+              sevakpallavi886@gmail.com
+            </a>
+          </div>
+
+          <div class="hero-stats-strip" aria-label="Academic and engineering highlights">
+            <div class="stat-box">
+              <span class="stat-value">8.95 / 10</span>
+              <span class="stat-label">Current CGPA</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">Winner</span>
+              <span class="stat-label">INDUS Hackathon</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">2 Roles</span>
+              <span class="stat-label">Backend &amp; QA Intern</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">Ahmedabad</span>
+              <span class="stat-label">Gujarat, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PROJECTS SECTION -->
+    <section id="projects" class="section section--alt" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">// Case Studies</span>
+          <h2 id="projects-heading" class="section-title">Featured Engineering Projects</h2>
+          <p class="section-subtitle">
+            Application-oriented systems built to solve real-world operational and booking workflows using
+            structured frontend, backend, and database architecture.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+          <button type="button" class="filter-btn is-active" data-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack</button>
+          <button type="button" class="filter-btn" data-filter="backend">Backend &amp; Database</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Agamya -->
+          <article class="card project-card" data-category="fullstack backend">
+            <div class="project-visual">
+              <img
+                src="assets/agamya-architecture.svg"
+                alt="Agamya Supply Chain Management System architecture showing web frontend, backend workflow engine, and database storage"
+                loading="lazy"
+                width="640"
+                height="260"
+              >
+            </div>
+            <div class="project-body">
+              <span class="project-category">Supply Chain &amp; Operations</span>
+              <h3 class="project-title">Agamya — Supply Chain Management System</h3>
+              <p class="project-summary">
+                A practical technology solution focused on supply chain management and operational workflows,
+                designed to streamline real-world management requirements through software.
+              </p>
+
+              <div class="project-story">
+                <div class="story-row">
+                  <strong>Goal:</strong> Model and automate core supply chain and operational management workflows in a unified application.
+                </div>
+                <div class="story-row">
+                  <strong>Approach:</strong> Combined web frontend interfaces with backend service logic and relational/document database persistence.
+                </div>
+                <div class="story-row">
+                  <strong>Outcome:</strong> Delivered an application-oriented system demonstrating end-to-end operational workflow handling.
+                </div>
+              </div>
+
+              <div class="project-tags" aria-label="Technologies used">
+                <span class="tag tag--accent">Web Development</span>
+                <span class="tag">Backend Logic</span>
+                <span class="tag">Database Design</span>
+                <span class="tag">Workflow Systems</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://github.com/pallavisevak15/Agamya"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  View Source on GitHub &nearr;
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-secondary open-case-study"
+                  data-project="agamya"
+                >
+                  Case Study Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Tourism Booking System -->
+          <article class="card project-card" data-category="fullstack backend">
+            <div class="project-visual">
+              <img
+                src="assets/tourism-architecture.svg"
+                alt="Tourism Booking System architecture illustrating traveler portal, booking validation backend, and database records"
+                loading="lazy"
+                width="640"
+                height="260"
+              >
+            </div>
+            <div class="project-body">
+              <span class="project-category">Full-Stack Web Application</span>
+              <h3 class="project-title">Tourism Booking System</h3>
+              <p class="project-summary">
+                A tourism-focused web application built to manage end-to-end tourism booking workflows,
+                connecting user-facing reservation flows with reliable backend and database operations.
+              </p>
+
+              <div class="project-story">
+                <div class="story-row">
+                  <strong>Goal:</strong> Provide a structured, user-friendly platform for managing tourism-related booking workflows.
+                </div>
+                <div class="story-row">
+                  <strong>Approach:</strong> Integrated frontend views, backend request handling, and structured database storage into one cohesive system.
+                </div>
+                <div class="story-row">
+                  <strong>Outcome:</strong> Demonstrated practical full-stack application development and structured problem solving.
+                </div>
+              </div>
+
+              <div class="project-tags" aria-label="Technologies used">
+                <span class="tag tag--accent">Frontend</span>
+                <span class="tag">Backend</span>
+                <span class="tag">Database</span>
+                <span class="tag">Full-Stack</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://github.com/pallavisevak15/Booking-system-"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  View Source on GitHub &nearr;
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-secondary open-case-study"
+                  data-project="tourism"
+                >
+                  Case Study Details
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="card github-banner">
+          <div>
+            <h3>Explore More Code &amp; Hackathon Prototypes</h3>
+            <p style="margin: 4px 0 0;">
+              Follow my ongoing repositories in Full-Stack Development, FastAPI, AI/ML, and Data Analytics on GitHub.
+            </p>
+          </div>
+          <a
+            href="https://github.com/pallavisevak15"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            github.com/pallavisevak15 &nearr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT, SKILLS & EDUCATION SECTION -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">// Background &amp; Capabilities</span>
+          <h2 id="about-heading" class="section-title">About Me, Skills &amp; Education</h2>
+          <p class="section-subtitle">
+            Building a strong engineering foundation at Ahmedabad Institute of Technology (GTU) while applying
+            full-stack and AI/ML skills to practical software problems.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card">
+            <h3>My Engineering Journey</h3>
+            <p style="margin-top: 12px;">
+              I am a third-year Computer Engineering student at <strong>Ahmedabad Institute of Technology (GTU)</strong>
+              maintaining an <strong>8.95/10 CGPA</strong>, following consistent academic performance in Higher Secondary
+              (89.95%) and Secondary Education (94%).
+            </p>
+            <p>
+              My technical work spans frontend interfaces, backend APIs with Python and FastAPI, relational and NoSQL
+              databases (MySQL and MongoDB), and applied Machine Learning and Deep Learning. Winning the hackathon at
+              INDUS and competing in multiple hackathons strengthened my ability to collaborate under pressure and turn
+              ideas into working software quickly.
+            </p>
+
+            <h4 style="margin-top: 20px; font-size: 1rem;">Areas of Interest</h4>
+            <ul class="interests-list" aria-label="Areas of interest">
+              <li class="tag tag--accent">Full-Stack Development</li>
+              <li class="tag tag--accent">Artificial Intelligence &amp; ML</li>
+              <li class="tag">Deep Learning</li>
+              <li class="tag">Data Analytics</li>
+              <li class="tag">Software Development</li>
+            </ul>
+
+            <h4 style="margin-top: 20px; font-size: 1rem;">Languages</h4>
+            <p style="margin-top: 6px; margin-bottom: 0;">English &middot; Hindi &middot; Gujarati</p>
+          </div>
+
+          <div class="card">
+            <div class="tabs-header" role="tablist" aria-label="Skills and Education tabs">
+              <button
+                type="button"
+                role="tab"
+                id="tab-skills"
+                class="tab-btn is-active"
+                aria-selected="true"
+                aria-controls="panel-skills"
+              >
+                Technical Skills
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-education"
+                class="tab-btn"
+                aria-selected="false"
+                aria-controls="panel-education"
+              >
+                Education
+              </button>
+            </div>
+
+            <div id="panel-skills" role="tabpanel" aria-labelledby="tab-skills" class="skills-group">
+              <div>
+                <div class="skill-category-title">Programming Languages</div>
+                <ul class="skill-pills">
+                  <li class="tag tag--accent">Python</li>
+                  <li class="tag tag--accent">Java</li>
+                  <li class="tag">C</li>
+                </ul>
+              </div>
+              <div>
+                <div class="skill-category-title">Web &amp; Backend</div>
+                <ul class="skill-pills">
+                  <li class="tag">HTML</li>
+                  <li class="tag">CSS</li>
+                  <li class="tag">JavaScript</li>
+                  <li class="tag tag--accent">FastAPI</li>
+                  <li class="tag">MERN Stack</li>
+                </ul>
+              </div>
+              <div>
+                <div class="skill-category-title">Databases</div>
+                <ul class="skill-pills">
+                  <li class="tag">MySQL</li>
+                  <li class="tag">MongoDB</li>
+                </ul>
+              </div>
+              <div>
+                <div class="skill-category-title">AI / ML &amp; Analytics</div>
+                <ul class="skill-pills">
+                  <li class="tag tag--accent">Machine Learning</li>
+                  <li class="tag tag--accent">Deep Learning</li>
+                  <li class="tag">Data Analytics</li>
+                </ul>
+              </div>
+              <div>
+                <div class="skill-category-title">Developer Tools</div>
+                <ul class="skill-pills">
+                  <li class="tag">GitHub</li>
+                  <li class="tag">Visual Studio Code</li>
+                  <li class="tag">AI-assisted development tools</li>
+                </ul>
+              </div>
+            </div>
+
+            <div id="panel-education" role="tabpanel" aria-labelledby="tab-education" class="edu-timeline" hidden>
+              <div class="edu-item">
+                <div class="edu-item-top">
+                  <h4 class="edu-degree">Bachelor of Engineering — Computer Engineering</h4>
+                  <span class="edu-score">CGPA: 8.95/10</span>
+                </div>
+                <p class="edu-school">Ahmedabad Institute of Technology (GTU) &middot; 2024 – Present</p>
+              </div>
+
+              <div class="edu-item">
+                <div class="edu-item-top">
+                  <h4 class="edu-degree">Higher Secondary Education (12th)</h4>
+                  <span class="edu-score">89.95%</span>
+                </div>
+                <p class="edu-school">Senior Secondary Schooling</p>
+              </div>
+
+              <div class="edu-item">
+                <div class="edu-item-top">
+                  <h4 class="edu-degree">Secondary Education (10th)</h4>
+                  <span class="edu-score">94%</span>
+                </div>
+                <p class="edu-school">Secondary Schooling</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EXPERIENCE & ACHIEVEMENTS SECTION -->
+    <section id="experience" class="section section--alt" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">// Track Record</span>
+          <h2 id="experience-heading" class="section-title">Internship Experience &amp; Achievements</h2>
+          <p class="section-subtitle">
+            Hands-on industry internship roles in backend development and software testing alongside competitive
+            hackathon recognition.
+          </p>
+        </div>
+
+        <div class="exp-grid">
+          <div>
+            <h3 class="exp-column-title">Internship Experience</h3>
+            <div class="timeline-list">
+              <article class="card timeline-card">
+                <h4 class="role-title">Backend Development Intern</h4>
+                <div class="company-name">CodeAlpha</div>
+                <p style="margin: 0;">
+                  Worked on backend development tasks, applying server-side logic, API design principles,
+                  and structured problem-solving in a practical internship environment.
+                </p>
+              </article>
+
+              <article class="card timeline-card">
+                <h4 class="role-title">Software Testing Intern</h4>
+                <div class="company-name">iStudio</div>
+                <p style="margin: 0;">
+                  Gained hands-on experience in software testing practices, verifying application behavior,
+                  identifying defects, and supporting software quality assurance.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="exp-column-title">Achievements &amp; Hackathons</h3>
+            <div class="timeline-list">
+              <article class="card timeline-card">
+                <span class="tag tag--accent" style="margin-bottom: 10px;">1st Place / Winner</span>
+                <h4 class="role-title">Hackathon Winner — INDUS</h4>
+                <p style="margin: 0;">
+                  Won a competitive hackathon organized at INDUS by designing and delivering a practical
+                  technology-driven solution under time constraints.
+                </p>
+              </article>
+
+              <article class="card timeline-card">
+                <h4 class="role-title">Multi-Hackathon Participant</h4>
+                <p style="margin: 0;">
+                  Participated in multiple hackathons involving collaborative team problem solving,
+                  rapid prototyping, and end-to-end solution development.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RESUME SECTION -->
+    <section id="resume" class="section" aria-labelledby="resume-heading">
+      <div class="container">
+        <div class="resume-toolbar no-print">
+          <div>
+            <span class="section-eyebrow">// Curriculum Vitae</span>
+            <h2 id="resume-heading" class="section-title" style="margin-bottom: 4px;">Resume</h2>
+            <p class="section-subtitle">Structured summary below. Print or save directly as a clean PDF.</p>
+          </div>
+
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <button type="button" id="print-resume-btn" class="btn btn-primary">
+              Download / Print Resume PDF
+            </button>
+          </div>
+        </div>
+
+        <div class="resume-sheet">
+          <div class="resume-sheet-header">
+            <div>
+              <h3 style="font-size: 1.5rem; margin-bottom: 4px;">Pallavi Gajendrabhai Sevak</h3>
+              <p style="margin: 0; font-family: var(--font-mono); font-size: 0.88rem; color: var(--accent-primary);">
+                Computer Engineering Student | Full-Stack Development | AI/ML | Data Analytics
+              </p>
+            </div>
+            <div style="font-size: 0.88rem; color: var(--text-secondary);">
+              <div>Ahmedabad, Gujarat, India</div>
+              <div>6355326465 &middot; sevakpallavi886@gmail.com</div>
+              <div>github.com/pallavisevak15</div>
+            </div>
+          </div>
+
+          <div class="resume-columns">
+            <div>
+              <div class="resume-block">
+                <h3>Education</h3>
+                <ul class="resume-list">
+                  <li><strong>B.E. Computer Engineering</strong> — Ahmedabad Institute of Technology (GTU), 2024–Present (CGPA: 8.95/10)</li>
+                  <li><strong>Higher Secondary (12th)</strong> — 89.95%</li>
+                  <li><strong>Secondary (10th)</strong> — 94%</li>
+                </ul>
+              </div>
+
+              <div class="resume-block">
+                <h3>Internship Experience</h3>
+                <ul class="resume-list">
+                  <li><strong>Backend Development Intern</strong> &middot; CodeAlpha</li>
+                  <li><strong>Software Testing Intern</strong> &middot; iStudio</li>
+                </ul>
+              </div>
+
+              <div class="resume-block" style="margin-bottom: 0;">
+                <h3>Achievements</h3>
+                <ul class="resume-list">
+                  <li><strong>Hackathon Winner — INDUS:</strong> Won a hackathon organized at INDUS.</li>
+                  <li><strong>Hackathon Participation:</strong> Collaborative problem solving &amp; rapid solution development.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div>
+              <div class="resume-block">
+                <h3>Technical Skills</h3>
+                <ul class="resume-list">
+                  <li><strong>Languages:</strong> Python, Java, C</li>
+                  <li><strong>Web:</strong> HTML, CSS, JavaScript</li>
+                  <li><strong>Backend:</strong> Python, FastAPI</li>
+                  <li><strong>Databases:</strong> MySQL, MongoDB</li>
+                  <li><strong>AI / ML:</strong> Machine Learning, Deep Learning</li>
+                  <li><strong>Additional:</strong> Data Analytics, MERN Stack</li>
+                  <li><strong>Tools:</strong> GitHub, Visual Studio Code, AI-assisted development tools</li>
+                </ul>
+              </div>
+
+              <div class="resume-block" style="margin-bottom: 0;">
+                <h3>Projects</h3>
+                <ul class="resume-list">
+                  <li><strong>Agamya — Supply Chain Management System</strong> (github.com/pallavisevak15/Agamya)</li>
+                  <li><strong>Tourism Booking System</strong> (github.com/pallavisevak15/Booking-system-)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="section section--alt" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div>
+          <span class="section-eyebrow">// Get In Touch</span>
+          <h2 id="contact-heading" class="section-title">Let's Connect</h2>
+          <p>
+            I am actively seeking internship and placement opportunities in Full-Stack Development,
+            AI/ML, and Data Analytics. Reach out for collaborations, engineering roles, or project discussions.
+          </p>
+
+          <div class="contact-info-list">
+            <a href="mailto:sevakpallavi886@gmail.com" class="contact-info-item">
+              <strong style="min-width: 72px; color: var(--text-primary);">Email</strong>
+              <span>sevakpallavi886@gmail.com</span>
+            </a>
+            <a href="tel:+916355326465" class="contact-info-item">
+              <strong style="min-width: 72px; color: var(--text-primary);">Phone</strong>
+              <span>+91 6355326465</span>
+            </a>
+            <a href="https://www.linkedin.com/in/pallavi-sevak-74a9a534a" target="_blank" rel="noopener noreferrer" class="contact-info-item">
+              <strong style="min-width: 72px; color: var(--text-primary);">LinkedIn</strong>
+              <span>linkedin.com/in/pallavi-sevak-74a9a534a &nearr;</span>
+            </a>
+            <a href="https://github.com/pallavisevak15" target="_blank" rel="noopener noreferrer" class="contact-info-item">
+              <strong style="min-width: 72px; color: var(--text-primary);">GitHub</strong>
+              <span>github.com/pallavisevak15 &nearr;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contact-name" class="form-label">Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Your full name"
+                  required
+                  autocomplete="name"
+                >
+              </div>
+              <div class="form-field">
+                <label for="contact-email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@example.com"
+                  required
+                  autocomplete="email"
+                >
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-phone" class="form-label">Phone (Optional)</label>
+              <input
+                type="tel"
+                id="contact-phone"
+                name="phone"
+                class="form-input"
+                placeholder="+91 XXXXX XXXXX"
+                autocomplete="tel"
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message" class="form-label">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                class="form-textarea"
+                placeholder="Share details about an internship, role, or collaboration..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p style="margin: 0;">&copy; <span id="current-year"></span> Pallavi Gajendrabhai Sevak. Built with semantic HTML, CSS &amp; JS.</p>
+      <a href="#home">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Accessible Case Study Modal -->
+  <div id="case-study-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span id="modal-category" class="project-category"></span>
+          <h2 id="modal-title" style="font-size: 1.5rem;"></h2>
+        </div>
+        <button type="button" id="modal-close-btn" class="icon-btn" aria-label="Close case study dialog">&times;</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
